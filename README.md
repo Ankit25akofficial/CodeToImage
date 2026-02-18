@@ -1,7 +1,10 @@
 # Code2Img
 
-![image](https://github.com/user-attachments/assets/a9f669b7-8d3d-4614-863c-b1ed5f2e0b81)
+<img width="1902" height="824" alt="image" src="https://github.com/user-attachments/assets/8172e9e2-dae8-4bc8-b348-c0101a2b2dfb" />
+<br>
+<br>
+<img width="1899" height="814" alt="image" src="https://github.com/user-attachments/assets/ef33aa89-a122-48bb-9a07-fcc7fa7ff3be" />
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/00074a51-d294-475c-ad68-dec034a2b13f/deploy-status)](https://app.netlify.com/projects/code2img-zuned/deploys)
+
 
 A tool to convert code snippets into images.
